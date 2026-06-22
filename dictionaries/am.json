@@ -1,0 +1,97 @@
+{
+  "nav": {
+    "home": "ዋና ገጽ",
+    "categories": "የስራ ዘርፎች",
+    "requirements": "የጉዞ ዝግጅት",
+    "about": "ስለ ኤጀንሲው",
+    "contact": "ያግኙን",
+    "team": "ቡድናችን",
+    "faq": "ጥያቄና መልስ (FAQ)",
+    "licenses": "ፈቃዶች",
+    "jobs": "ስራዎችን ፈልግ",
+    "successStories": "የስኬት ታሪኮች"
+  },
+  "hero": {
+    "title1": "የውጭ ሀገር",
+    "title2": "ስራና ሰራተኛ",
+    "title3": "አገናኝ ኤጀንሲ",
+    "desc": "ህጋዊ፣ ታማኝ እና ፈጣን ስራ ስምሪት ወደ አረብ ሀገራት።",
+    "applyNow": "አሁኑኑ ያመልክቱ",
+    "explore": "የስራ ዘርፎች"
+  },
+  "trust": {
+    "licensed": "ፈቃድ ያለው ኤጀንሲ",
+    "verified": "የተረጋገጡ አሰሪዎች",
+    "transparent": "ግልጽ አሰራር",
+    "support": "የተሟላ ድጋፍ"
+  },
+  "stats": {
+    "placements": "የተላኩ ሰራተኞች",
+    "experience": "የስራ ልምድ",
+    "countries": "የምንልክባቸው ሀገራት",
+    "success": "ህጋዊ እና አስተማማኝ"
+  },
+  "categories": {
+    "title": "ዋና ዋና ክፍት ስራዎች",
+    "construction": "ኮንስትራክሽን",
+    "hospitality": "ሆስፒታሊቲ",
+    "healthcare": "ጤና ጥበቃ",
+    "drivers": "ሹፌር",
+    "domestic": "የቤት ሰራተኛ",
+    "caregivers": "ተንከባካቢ (Caregiver)",
+    "security": "ጥበቃ",
+    "engineering": "ምህንድስና"
+  },
+  "timeline": {
+    "title": "ደረጃ በደረጃ",
+    "apply": "ማመልከት",
+    "screening": "ማጣራት",
+    "docs": "ሰነድ",
+    "visa": "ቪዛ",
+    "travel": "ጉዞ",
+    "employment": "ስራ"
+  },
+  "features": {
+    "title": "ለምን ባህጃን ይመርጣሉ",
+    "legal": "ሙሉ ህጋዊነት",
+    "guidance": "የተሞክሮ አመራር",
+    "support": "ከዳር እስከ ዳር ድጋፍ"
+  },
+  "destinations": {
+    "saudi": "ሳዑዲ አረቢያ",
+    "uae": "የተባበሩት አረብ ኤምሬትስ",
+    "qatar": "ኳታር",
+    "kuwait": "ኩዌት",
+    "oman": "ኦማን",
+    "bahrain": "ባህሬን"
+  },
+  "about": {
+    "title": "የህይወት መስመርዎን ከታማኝ አጋር ጋር ይጀምሩ",
+    "story": "ስለ ኤጀንሲው",
+    "mission": "ተልዕኳችን",
+    "vision": "ራዕያችን",
+    "values": "እሴቶቻችን",
+    "integrity": "ታማኝነት",
+    "transparency": "ግልፅነት",
+    "respect": "አክብሮት",
+    "commitment": "ቁርጠኝነት"
+  },
+  "contact": {
+    "title": "ለስራ ለመመዝገብ መረጃዎን ያስገቡ",
+    "phone": "ስልክ",
+    "email": "ኢሜል",
+    "address": "አድራሻ",
+    "hours": "የስራ ሰዓት",
+    "submit": "መረጃዬን ላክ"
+  },
+  "requirements": {
+    "title": "ለመሄድ የሚያስፈልጉ ዋና ዋና መስፈርቶች",
+    "passport": "ፓስፖርት (Passport)",
+    "medical": "የጤና ምርመራ (Medical)",
+    "experience": "የስራ ልምድ ማስረጃ",
+    "education": "የትምህርት ማስረጃ",
+    "coc": "የብቃት ማረጋገጫ (COC)",
+    "id": "የፋይዳ መታወቂያ",
+    "faq": "በብዛት የሚጠየቁ ጥያቄዎች"
+  }
+}

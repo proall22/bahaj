@@ -1,0 +1,97 @@
+{
+  "nav": {
+    "home": "Home",
+    "categories": "Categories",
+    "requirements": "Requirements",
+    "about": "About",
+    "contact": "Contact",
+    "team": "Our Team",
+    "faq": "FAQ",
+    "licenses": "Licenses",
+    "jobs": "Browse Jobs",
+    "successStories": "Success Stories"
+  },
+  "hero": {
+    "title1": "Trusted International",
+    "title2": "Manpower Recruitment",
+    "title3": "for Gulf Opportunities",
+    "desc": "Connecting skilled Ethiopian professionals with verified employers across the Gulf region.",
+    "applyNow": "Apply Now",
+    "explore": "Explore Categories"
+  },
+  "trust": {
+    "licensed": "Licensed Agency",
+    "verified": "Verified Employers",
+    "transparent": "Transparent Process",
+    "support": "Dedicated Support"
+  },
+  "stats": {
+    "placements": "Successful Placements",
+    "experience": "Years Experience",
+    "countries": "Destination Countries",
+    "success": "Success Rate"
+  },
+  "categories": {
+    "title": "Explore Categories",
+    "construction": "Construction",
+    "hospitality": "Hospitality",
+    "healthcare": "Healthcare",
+    "drivers": "Drivers",
+    "domestic": "Domestic Workers",
+    "caregivers": "Caregivers",
+    "security": "Security",
+    "engineering": "Engineering"
+  },
+  "timeline": {
+    "title": "Step by Step",
+    "apply": "Apply",
+    "screening": "Screening",
+    "docs": "Documentation",
+    "visa": "Visa",
+    "travel": "Travel",
+    "employment": "Employment"
+  },
+  "features": {
+    "title": "Why Choose BAHJA",
+    "legal": "Legal & Transparent",
+    "guidance": "Experienced Guidance",
+    "support": "End-to-End Support"
+  },
+  "destinations": {
+    "saudi": "Saudi Arabia",
+    "uae": "UAE",
+    "qatar": "Qatar",
+    "kuwait": "Kuwait",
+    "oman": "Oman",
+    "bahrain": "Bahrain"
+  },
+  "about": {
+    "title": "Your Trusted Partner for Gulf Employment",
+    "story": "Our Story",
+    "mission": "Our Mission",
+    "vision": "Our Vision",
+    "values": "Our Core Values",
+    "integrity": "Integrity",
+    "transparency": "Transparency",
+    "respect": "Respect",
+    "commitment": "Commitment"
+  },
+  "contact": {
+    "title": "Ready for Your Next Opportunity?",
+    "phone": "Phone",
+    "email": "Email",
+    "address": "Address",
+    "hours": "Office Hours",
+    "submit": "Submit Application"
+  },
+  "requirements": {
+    "title": "Your Guide to Deployment",
+    "passport": "Valid Passport",
+    "medical": "Medical Certificate",
+    "experience": "Experience Documents",
+    "education": "Education Certificates",
+    "coc": "COC Certificate",
+    "id": "National ID",
+    "faq": "Frequently Asked Questions"
+  }
+}
